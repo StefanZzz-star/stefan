@@ -1,0 +1,7 @@
+{
+  "name": "伊曼沙特专线报价",
+  "description": "专业沙特双清包税到门物流报价系统。智能计算空运与海运成本，提供精准时效预估。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
